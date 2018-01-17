@@ -1,6 +1,6 @@
 # The `allIndex()` function
 ## What it does:
-It finds the indexes of all instances of a string in a list or string.
+It finds the indexes of the first characters of all instances of a string in a list or string.
 ## Syntax:
 `allIndex(mlist, query)`
 ## Arguments:
